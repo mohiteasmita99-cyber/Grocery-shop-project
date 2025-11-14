@@ -1,5 +1,6 @@
 .navbar{
             background-color: rgb(9, 1, 36);
+            margin-top: 10px;
         }
         .img1{
           width: 100px ;
@@ -378,4 +379,69 @@
           color: white;
           border: 1px solid white;
         }
-      
+        /*--Deals page css--*/
+        .navbar2
+        {
+          background-color: green;
+        
+        }
+
+        /*--Deals page css--*/
+.filter-box {
+    width: 280px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 4px rgba(0,0,0,0.1);
+}
+
+.filter-title {
+    margin: 0;
+    font-size: 18px;
+    padding-bottom: 5px;
+    border-bottom: 3px solid #2abf69;
+    display: inline-block;
+}
+
+.search-box {
+    position: relative;
+    margin: 15px 0;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px 30px 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+    font-size: 16px;
+    color: #777;
+}
+
+.brand-list {
+    max-height: 330px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.brand-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.brand-item input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+/*--card css--*/
