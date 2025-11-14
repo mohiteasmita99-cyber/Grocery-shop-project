@@ -1,0 +1,381 @@
+.navbar{
+            background-color: rgb(9, 1, 36);
+        }
+        .img1{
+          width: 100px ;
+          height: 70px;
+        }
+        .nav-link{
+          color: white;
+        }
+        .nav-link:hover{
+        
+          color: red;
+        }
+        .btn{
+          color: white;
+        }
+        /*--Carousel 1--*/
+        .carousel-inner{
+          width: 1345px;
+          height: 500px;
+          box-shadow: 5px 5px 5px rgb(206, 225, 248);
+          margin: 20px 0 10px 5px;
+          border-radius: 0;
+        }
+        .carouselimg{
+          width: 1350px;
+          height:500px ;
+        }
+        /*--Container--*/
+      .container {
+      display: flex;
+      max-width: 1500px;
+      gap: 1rem;
+      margin: 1rm auto;
+   background-color:white;
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 200px;
+     margin-top: 5px;
+    }
+     .container1 {
+      display: flex;
+      max-width: 1500px;
+      gap: 1rem;
+      margin: 1rm auto;
+   background-color:white;
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 200px;
+     margin-top: 100px;
+    }
+    .sidebar2 {
+      flex: 1;
+      background-color: white;
+      border-radius: 8px;
+      cursor: pointer;  
+      margin-right: 10px; 
+      width: 40px;
+      height: 100px;
+     
+      
+    } 
+    .img5{
+      height: 200px;
+      width: 210px; 
+      margin-left: 0;
+      padding: 1rem; 
+      border-radius: 200px;
+      transform: scale(1,1);
+       transition-delay: 2s;
+      transition: 1s;
+       border: 1px solid rgb(206, 240, 248);
+    }
+    .img5:hover{
+      transform: scale(1,1.2);
+    }
+    .sidebar3 {
+      flex: 1;
+      background-color: white;
+      border-radius: 8px;
+      cursor: pointer;  
+      margin-right: 70px; 
+      width: 40px;
+      height: 300px;
+      margin-left: 280px;
+    margin-top: 180px;
+      margin-bottom: 50px;
+      
+    } 
+    .img3{
+      height: 200px;
+      width: 210px; 
+      margin-left: 0;
+      padding: 1rem; 
+      border-radius: 200px;
+      transform: scale(1,1);
+       transition-delay: 2s;
+      transition: 1s;
+    }
+    .img3:hover{
+      transform: scale(1,1.2);
+    }
+    .sidebar4 {
+      flex: 1;
+      background-color: white;
+      border-radius: 8px;
+      cursor: pointer;  
+      margin-right: 30px;
+      width: 40px;
+      height: 300px;
+      
+    margin-top: 180px;
+      margin-bottom: 50px;
+      
+    } 
+    .sidebar5 {
+      flex: 1;
+      background-color: white;
+      border-radius: 8px;
+      cursor: pointer;  
+      margin-right: 300px; 
+      width: 40px;
+      height: 300px;
+      margin-left: 10px;
+    margin-top: 180px;
+      margin-bottom: 50px;
+      
+    } 
+    /*--poduct shop by--*/
+    .containershop {
+      display: flex;
+      max-width: 1240px;
+      gap: 1rem;
+   background-color:rgb(215, 216, 216);
+    padding-left: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 300px;
+     margin-top: 20px;
+     margin-left: 60px;
+  
+     
+    }
+    .sidebarshop {
+      flex: 1;
+      background-color: white;
+      border-radius: 8px;
+      cursor: pointer;  
+      width: 60px;
+      height: 240px;
+      padding-top:10px;
+      margin-top: 10px;
+      padding-bottom: 10px;
+      margin-left: 10px;
+       transition-delay: 2s;
+      transition: 1s;
+      margin-bottom: 10px;  
+    } 
+    .sidebarshop:hover{
+       transform: scale(1,1.2);
+    }
+    .sidebarshop2 {
+      flex: 1;
+      background-color: white;
+      border-radius: 8px;
+      cursor: pointer;  
+      width: 60px;
+      height: 240px;
+      padding-top:10px;
+      margin-top: 10px;
+      padding-bottom: 10px;
+      margin-left: 20px;
+        transition-delay: 2s;
+      transition: 1s;
+      margin-bottom: 10px;
+       transition-delay: 2s;
+      transition: 1s;
+      margin-bottom: 10px;  
+    } 
+    .sidebarshop2:hover{
+       transform: scale(1,1.2);
+    }
+    
+    .img6{
+      height: 160px;
+      width: 170px; 
+      margin-left: 0;
+      padding: 1rem; 
+      transform: scale(1,1);
+       
+      
+    }
+    
+     .containershop2 {
+      display: flex;
+      max-width: 1240px;
+      gap: 1rem;
+   background-color:rgb(215, 216, 216);
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 300px;
+     margin-left: 60px;
+     
+    }
+     .containershop3 {
+      display: flex;
+      max-width: 1240px;
+      gap: 1rem;
+   background-color:rgb(215, 216, 216);
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 300px;
+     margin-left: 60px;
+     
+    }
+    /*--sider--*/
+    .carousel-inner2{
+          width: 1100px;
+          height: 350px;
+          box-shadow: 5px 5px 5px rgb(206, 225, 248);
+          margin: 150px 0 20px 120px;
+          border-radius: 0;
+          background-color: red;
+      
+        }
+        .carouselimg2{
+          width: 1100px;
+          height: 350px;
+          margin-top: 5;
+        }
+        /*--Brand Css--*/
+         .carousel-innerbrand{
+          width: 1100px;
+          height: 250px;
+          margin: 50px 0 20px 270px;
+          border-radius: 0;
+          background-color:white;
+      
+        }
+        .carouselimgbrand{
+          width: 150px;
+          height: 150px;
+          margin-top: 30px;
+          margin-right: 16px;
+          border-radius: 100px;
+          border: 1px solid black;
+        }
+
+        
+        /*--About us page css--*/
+
+        .aboutus{
+          display: flex;
+      max-width: 1240px;
+      gap: 1rem;
+   background-color:white;
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 600px;
+     margin-left: 50px;
+     margin-top: 10px;
+     
+        }
+        .aboutussid{
+          flex: 1;
+      background-color: white;
+      border-radius: 8px;
+      cursor: pointer;  
+      width: 400px;
+      height: 540px;
+      padding-top:10px;
+      margin-top: 10px;
+      padding-bottom: 10px;
+      margin-left: 20px;
+
+    } 
+       .imgabout{
+      height: 500px;
+      width: 600px; 
+      margin-left: 0;
+      padding: 1rem; 
+      transform: scale(1,1);
+ 
+    } 
+    .delivery{
+          display: flex;
+      max-width: 1000px;
+      gap: 1rem;
+   background-color:white;
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 250px;
+     margin-left: 160px;
+     margin-top: 20px;
+     
+        }
+     .imgdelivery{
+      height: 250px;
+      width: 1000px; 
+      margin-left: 0;
+      padding: 1rem; 
+      transform: scale(1,1);
+      border: 4px solid rgb(43, 27, 27);
+      box-shadow: 4px 4px 5px 4px rgb(61, 36, 36);
+  
+    } 
+    /*--contact page css--*/
+     .aboutus2{
+          display: flex;
+      max-width: 1340px;
+      gap: 1rem;
+   background-color:rgb(219, 219, 221);
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 440px;
+
+     margin-top: 50px;
+     
+        }
+        .aboutussid2{
+          flex: 1;
+      background-color:rgb(219, 219, 221);
+      border-radius: 8px;
+      cursor: pointer;  
+      width: 400px;
+      height: 440px;
+      padding-top:10px;
+  
+      padding-bottom: 10px;
+      margin-left: 10px;
+
+    } 
+    .imagecon{
+      width: 190px;
+      height: 120px;
+      margin-left: 80px;
+    }
+      .nav-link2{
+          color: rgb(12, 0, 0);
+        }
+        .nav-link2:hover{
+        
+          color:green;
+        }
+        .btn2{
+          color: white;
+          border: 1px solid white;
+        }
+      
