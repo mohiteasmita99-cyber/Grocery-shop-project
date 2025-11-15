@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booostrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+
+   
+</head>
+<body>
+    <style>
+        body{
+            background-color: rgb(247, 237, 239);
+        }
+        .navbar{
+            background-color: rgb(110, 42, 2);
+        }
+        .nav-link{
+            color: white;
+        }
+        /*--Carousel 1--*/
+        .carousel-inner{
+          width: 1245px;
+          height: 500px;
+          box-shadow: 5px 5px 5px rgb(206, 225, 248);
+          margin: 20px 0 10px 50px;
+          border-radius: 0;
+        }
+        .carouselimg{
+          width: 1250px;
+          height:500px ;
+        }
+                
+        /*--About us page css--*/
+
+        .aboutus{
+          display: flex;
+      max-width: 1240px;
+      gap: 1rem;
+   background-color:rgb(247, 237, 239);
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 550px;
+     margin-left: 50px;
+     margin-top:20px;
+     
+        }
+        .aboutussid{
+          flex: 1;
+      background-color:rgb(247, 237, 239);
+      border-radius: 8px;
+      cursor: pointer;  
+      width: 400px;
+      height: 540px;
+      padding-top:10px;
+      margin-top: 10px;
+      padding-bottom: 10px;
+      margin-left: 20px;
+
+    } 
+       .imgabout{
+      height: 350px;
+      width: 600px; 
+      margin-left: 0;
+      padding: 1rem; 
+      transform: scale(1,1);
+ 
+    }
+    
+     /*--poduct shop by--*/
+    .containershop {
+      display: flex;
+      max-width: 1240px;
+      gap: 1rem;
+   background-color:rgb(247, 237, 239);
+    padding-left: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      z-index: 100;
+      height: 300px;
+     margin-top: 40px;
+     margin-left: 40px;
+  
+     
+    }
+    .sidebarshop2 {
+      flex: 1;
+      background-color: white;
+      border-radius: 8px;
+      cursor: pointer;  
+      width: 60px;
+      height: 240px;
+      padding-top:10px;
+      margin-top: 10px;
+      padding-bottom: 10px;
+      margin-left: 20px;
+        transition-delay: 2s;
+      transition: 1s;
+      margin-bottom: 10px;
+       transition-delay: 2s;
+      transition: 1s;
+      margin-bottom: 10px;  
+      box-shadow: 0 6px 7px rgb(247, 193, 193);
+    } 
+    .sidebarshop2:hover{
+       transform: scale(1,1.2);
+    }
+    
+    .img6{
+      height: 160px;
+      width: 170px; 
+      margin-left: 20px;
+      padding: 1rem; 
+      transform: scale(1,1);
+       
+      
+    }
+    </style>
+  <nav class="navbar navbar-expand-lg bg-body-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><h2 style="color: rgb(247, 221, 197);">Cake Shop</h2></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Category</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#">Contact me</a>
+        </li>
+      </ul>
+      <span class="navbar-text">
+    <h4 style="color: white;"><i class="fa-solid fa-cart-arrow-down"></i>&nbsp;&nbsp;
+    <i class="fa-brands fa-facebook"></i>&nbsp;&nbsp;<i class="fa-brands fa-square-twitter"></i>&nbsp;&nbsp;
+<i class="fa-brands fa-square-instagram"></i></h4>
+    
+      </span>
+    </div>
+  </div>
+</nav> 
+
+<!--Silder-->
+<!--Carousel-->
+<div id="carouselExampleCaptions" class="carousel slide "data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src=" https://www.warmoven.in/cdn/shop/files/fruite-cake.jpg?v=1749833455&width=1080"  alt="img1" class="carouselimg">
+      <div class="carousel-caption d-none d-md-block">
+         <i style="color: rgb(236, 188, 30); size: 100px;" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+            <h4 style="color: rgb(2, 2, 58); font-weight: bolder;"> Delicious </h4>
+        <p><h2 style="color: white; font-weight: bold;"><h2>Online Cakes Delivery in Pune</h2> </p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://caketrays.co.uk/cdn/shop/articles/photo-1606983340126-99ab4feaa64a.jpg?v=1708806110"  alt="..." class="carouselimg">
+      <div class="carousel-caption d-none d-md-block">
+         <i style="color: rgb(236, 188, 30); size: 100px;" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+            <h4 style="color: rgb(2, 2, 58); font-weight: bolder;"> Delicious </h4>
+        <p><h2 style="color: rgb(75, 2, 17); font-weight: bold;"><h2>Online Cakes Delivery in Pune</h2> </p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://cakediwali.in/wp-content/uploads/2025/04/Untitled-design-2025-04-24T083818.817.jpg" class="carouselimg" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <i style="color: rgb(19, 14, 0); size: 100px;" class="fa-solid fa-star"></i>
+          <i style="color: rgb(19, 14, 0);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(19, 14, 0);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(20, 16, 0);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(19, 14, 0);" class="fa-solid fa-star"></i>
+            <h4 style="color: rgb(2, 2, 58); font-weight: bolder;"> <h4>Delicious</h4>
+        <p><h2 style="color: rgb(75, 2, 17); font-weight: bold;"><h2>Online Cakes Delivery in Pune</h2> </p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!--About us page-->
+  <h3 style="margin-top: 80px; text-align: center;color: black;font-weight: bold;">A B O U T   U S</h3>
+  <section>
+  <div class="aboutus">
+    <div class="aboutussid">
+         <i style="color: rgb(236, 188, 30); size: 100px;" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+          <i style="color: rgb(231, 187, 42);" class="fa-solid fa-star"></i>
+            <h4 style="color: rgb(2, 2, 58); font-weight: bolder;"><h4> Delicious </h4>
+        <p><h2 style="color: rgb(1, 1, 39); font-weight: bold;">Online Cakes Delivery in Pune</h2> </p>
+        <p><h5>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our healthy cakes delivery to Pune are freshly baked exclusively in our award-winning Pune bakery and each of these cakes are delicious baked to send online in Pune and can be delivered same day,
+             Midnight delivery or overnight cake delivery in Pune city. Are
+              you looking for the best dessert to serve during a party?
+               Then our gourmet cakes can be the best option for Pune. You
+                can serve them during birthdays, anniversaries, and other
+                 special occasions..</h5></p>
+    
+    
+       <br>
+                  
+  </div>
+                  
+                  <!--image2-->
+  <div class="aboutussid">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7H4MqToPmvRGdlHXIGyCMwVoKihOLKMzovw&s" alt="" class=imgabout>
+              
+        </div>
+  </div>
+  </section>
+
+  <!--Shop by prodect1-->
+   <h3 style="margin-top: 10px; text-align: center;color: black;font-weight: bold;">S H O P &nbsp; B Y  &nbsp; C A T E G O R Y </h3>
+<section>
+    
+  <div class="containershop">
+    <div class="sidebarshop2">
+   <img src="https://api.floraindia.com/upload/x8i2a54tpp1754035623750.webp" alt="" class="img6">
+   
+    <h5 style="text-align: center;color: black;">Chocolate Cake</h5>
+       <br>
+                  
+  </div>
+                  
+                  <!--image2-->
+  <div class="sidebarshop2">
+     <img src="https://media.istockphoto.com/id/1344684639/photo/delicious-homemade-red-velvet-cake.jpg?s=612x612&w=0&k=20&c=vysz7N11IecZdYQYl2is8PwaKSMKVKF9WNbfDnADEKA=" alt="" class="img6">
+   <h5 style="text-align: center;color: black;">Red Velvet C..</h5>            
+        </div>
+    
+  <!--image3-->
+    <div class="sidebarshop2">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6tx4MwhhslCYROQ4EzYu4dzsVhwqPRya5Ftsgf1JzBHtUe4kniR2YzMs5iTpB-_egzdo&usqp=CAU" alt="" class="img6">
+     <h5 style="text-align: center;color: black;">Carrot Cake</h5>          
+      </div>
+
+       <!--image4-->
+    <div class="sidebarshop2">
+     <img src="https://recipesblob.oetker.ca/assets/4ffbde4ec9a0438da9840bd29b73dda4/750x400/lemon-cake-11.webp" alt="" class="img6">
+     <h5 style="text-align: center;color: black;">Lemon Cake</h5>             
+      </div>
+
+       <!--image5-->
+    <div class="sidebarshop2">
+     <img src="https://sallysbakingaddiction.com/wp-content/uploads/2017/06/moist-chocolate-cupcakes-5.jpg" alt="" class="img6">
+     <h5 style="text-align: center;color: black;">CupCake</h5>           
+      </div>
+      </div>
+
+
+      <h3 style="margin-top: 80px; text-align: center;color: black;font-weight: bold;">C O N T A C T &nbsp;  M E</h3>
+      <section>
+
+      </section>
+</body>
+
+</html>
