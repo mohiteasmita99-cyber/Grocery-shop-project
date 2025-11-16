@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--CDN( Content Delivery network)-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--CDN js-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Grocery Shop</title>
+
+    <link rel="stylesheet" href="ProjectCss.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-body-light" >
+  <div class="container-fluid">
+   
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5502/index.html#"><h3 style="color: white;"><i class="fa-solid fa-house" ></i></h3></a>
+          
+        </li>
+       
+      </ul>
+      <span class="navbar-text">
+    <h4 style="color: white; cursor: pointer;">
+       <a href="http://127.0.0.1:5502/card.html" style="color: white;"> <i class="fa-solid fa-cart-arrow-down"></i></a>&nbsp;&nbsp;
+    <i class="fa-brands fa-facebook"></i>
+    &nbsp;&nbsp;<i class="fa-brands fa-square-twitter"></i>
+    &nbsp;&nbsp;<i class="fa-brands fa-square-instagram"></i>
+    &nbsp;&nbsp;Login </h4>
+      </span>
+    </div>
+  </div>
+</nav> 
+<!--Navgard-->
+   <nav class="navbar navbar-expand-lg bg-body-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><h3 style="color: rgb(244, 245, 190);">&nbsp;BigBasket &nbsp;</h3></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="http://127.0.0.1:5502/index.html">Home &nbsp;&nbsp;</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="http://127.0.0.1:5502/Deals.html">Deals &nbsp; &nbsp;</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link  dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Shop By Category 
+          </a>
+          <ul class="dropdown-menu" >
+            <li><a class="dropdown-item" href="#">Fourt & vegetables</a></li>
+            <li><a class="dropdown-item" href="#">Staples</a></li>
+            <li><a class="dropdown-item" href="#">Snacks & Namkeens</a></li>
+            <li><a class="dropdown-item" href="#">Beverages</a></li>
+             <li><a class="dropdown-item" href="#">Chilled & Dairy Foods</a></li>
+              <li><a class="dropdown-item" href="#">Ready To Cook</a></li>
+               <li><a class="dropdown-item" href="#">Ready To Eat</a></li>
+                <li><a class="dropdown-item" href="#">Baby Care</a></li>
+                 <li><a class="dropdown-item" href="#">Household Essentials</a></li>
+                  <li><a class="dropdown-item" href="#">Cleaning Needs</a></li>
+                   <li><a class="dropdown-item" href="#">Health Care</a></li>
+                    <li><a class="dropdown-item" href="#">Personal Care</a></li>
+                     <li><a class="dropdown-item" href="#">Stationaries</a></li>
+                      <li><a class="dropdown-item" href="#">Skin Care</a></li>
+                       <li><a class="dropdown-item" href="#">Oral Care</a></li>
+                        <li><a class="dropdown-item" href="#">Creams & Lotions</a></li>
+                         <li><a class="dropdown-item" href="#">Crockeries</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link  dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           &nbsp;&nbsp;All Product
+          </a>
+          <ul class="dropdown-menu" >
+            <li><a class="dropdown-item" href="#">Tea</a></li>
+            <li><a class="dropdown-item" href="#">Ghee</a></li>
+            <li><a class="dropdown-item" href="#">Oil</a></li>
+            <li><a class="dropdown-item" href="#">Fabric Care</a></li>
+            <li><a class="dropdown-item" href="#">Chocolates</a></li>
+            <li><a class="dropdown-item" href="#">Bettary & Electrics</a></li>
+            <li><a class="dropdown-item" href="#">Wheat</a></li>
+            <li><a class="dropdown-item" href="#">Dry Fruits</a></li>
+          </ul>
+        </li>
+       <li class="nav-item">
+          <a class="nav-link" href="http://127.0.0.1:5502/about.html">&nbsp; &nbsp;About Us </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="http://127.0.0.1:5502/contact.html">&nbsp; &nbsp;Contact me </a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h3>Categories</h3><hr>
+
+        <div class="category">
+            <button class="cat-btn ">Fruits & Vegetables</button>
+           
+        </div>
+
+        <button class="cat-btn">Staples</button>
+        <button class="cat-btn">Snacks & Namkeens</button>
+        <button class="cat-btn">Beverages</button>
+        <button class="cat-btn">Chilled & Dairy Foods</button>
+        <button class="cat-btn">Ready To Cook</button>
+        <button class="cat-btn">Ready To Eat</button>
+         <button class="cat-btn">Baby Care</button>
+          <button class="cat-btn">Household Essentials</button>
+           <button class="cat-btn">Cleaning Needs</button>
+            <button class="cat-btn">Health Care</button>
+             <button class="cat-btn">Personal Care</button>
+              <button class="cat-btn">Stationaries</button>
+                 <button class="cat-btn">Skin Care</button>
+                    <button class="cat-btn">Oral Care</button>
+                       <button class="cat-btn">Creams & Lotions</button>
+                        <button class="cat-btn">Crockeries</button>
+            
+
+    </aside>
+
+    <!-- Main Products Section -->
+    <main class="products">
+
+        <div class="header-section">
+            <h2>Fruits & Vegetables</h2>
+
+            <select class="sort-select">
+                <option>Recommended</option>
+                <option>Price - Low to High</option>
+                <option>Price - High to Low</option>
+            </select>
+        </div>
+
+        <!-- Product Grid veg 1 -->
+        <div class="product-grid">
+
+            <!-- Product Card -->
+           <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://www.jiomart.com/images/product/original/590003515/onion-1-kg-product-images-o590003515-p590003515-0-202511020955.jpg?im=Resize=(1000,1000)" alt="">
+                <h5>Veg Onion kg</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹75</span>
+                    <span class="new">₹50</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <!-- Product Card -->
+            <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://www.jiomart.com/images/product/original/590003517/tomato-1-kg-product-images-o590003517-p590003517-0-202408091800.jpg?im=Resize=(420,420)" alt="">
+                <h5>Veg Tomato</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹50</span>
+                    <span class="new">₹40</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <!-- Product Card -->
+            <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/0ba55cc5-1da2-4c01-9010-5b2c7328aabb-blob" alt="">
+                <h5>Veg Potato</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹30</span>
+                    <span class="new">₹20</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <!-- Product Card -->
+            <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/99ae1d06-8027-4a1d-a98f-ff7d7b7769f6-blob" alt="">
+                <h5>Veg Cabbage</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹55</span>
+                    <span class="new">₹45</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+        <!--prodct grid veg 2-->
+         <div class="product-grid">
+
+            <!-- Product Card -->
+            <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/6c662e5f-ff9c-4667-a268-6f38bb0bae6c-blob" alt="">
+                <h5>Veg Ginger</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹19</span>
+                    <span class="new">₹28</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/71e4e26d-322a-4d31-b021-1cde8bb21cb0-blob" alt="">
+                <h5>Veg French Beans</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹40</span>
+                    <span class="new">₹30</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/abcf5593-88cc-4e24-9dda-28afc2e06624-blob" alt="">
+                <h5>Veg Brinjal Ujala</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹39</span>
+                    <span class="new">₹29</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/0031389f-b59a-49cb-b3bd-8a762eb8c15f-blob" alt="">
+                <h5>Veg Coriander Leaves</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹15</span>
+                    <span class="new">₹10</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            </div>
+            <!--Veg3 -->
+            <div class="product-grid">
+
+            <!-- Product Card -->
+            <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/7ee4035e-ba46-405e-b50a-96cb589a1ce9-blob" alt="">
+                <h5>Veg Cauliflower</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹40</span>
+                    <span class="new">₹20</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/2933ffd2-9ea4-4cfe-9e78-436778f2da21-Greens_Palak.jpg" alt="">
+                <h5>Veg Greens Palak</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹30</span>
+                    <span class="new">₹25</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/common/master/ggarlic_pickle_500gm.jpg" alt="">
+                <h5>Veg Garlic Hill</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹300</span>
+                    <span class="new">₹125</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/ea5fa851-2715-476f-98fb-c97b12a962ea-carrot.jpg" alt="">
+                <h5>Veg Carrot</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹50</span>
+                    <span class="new">₹35</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            </div>
+            <!--Fruits 1-->
+            <div class="product-grid">
+
+            <!-- Product Card -->
+            <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/7bb01898-1f8e-4ed6-9dd4-bec3f1714e38-blob" alt="">
+                <h5>Pomegranate Kabul</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹200</span>
+                    <span class="new">₹100</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/346b5c97-4faf-4b54-ba39-7b7cc391c11a-112795.jpg" alt="">
+                <h5>Apple Royal Gala</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹300</span>
+                    <span class="new">₹250</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/5eade1ac-5f27-40f4-b38c-c5e0b97fbb09-blob" alt="">
+                <h5>Papaya</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹45</span>
+                    <span class="new">₹35</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/a72365c8-daf6-4323-849c-3c3e1c87c0a5-blob" alt="">
+                <h5>Banana Nendran</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹80</span>
+                    <span class="new">₹50</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            </div>
+            <!--fruits 2-->
+          <div class="product-grid">
+
+            <!-- Product Card -->
+            <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/1c2a2789-2956-4b16-864a-434562bb848d-blob" alt="">
+                <h5>Guava</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹50</span>
+                    <span class="new">₹25</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/f73cd6c4-0b66-4b82-a0f9-d3e155da7ae7-000217.jpg" alt="">
+                <h5>Pineapple</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹40</span>
+                    <span class="new">₹25</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/f9bc14cb-8f92-42ed-87c5-f0b2ca4db50e-blob" alt="">
+                <h5>Watermelon Kiran</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹100</span>
+                    <span class="new">₹84</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/f4cf9db6-abcc-4049-911d-acd89ac00c70-112817.jpg" alt="">
+                <h5>Orange Imported</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹70</span>
+                    <span class="new">₹58</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+        <!--fruits3-->
+        <div class="product-grid">
+
+            <!-- Product Card -->
+            <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/common/master/grapes_paneer_500gm_5199.jpg" alt="">
+                <h5>Black Grapes Paneer</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹190</span>
+                    <span class="new">₹130</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/db4b3e5f-0d69-46f6-847d-ca92885a9a77-blob" alt="">
+                <h5>Dragon Fruit</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹50</span>
+                    <span class="new">₹38</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/15f92a10-fc58-40c1-9bc2-fbbc4245e4ed-000226.jpg" alt="">
+                <h5>Strawberry Box</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹184</span>
+                    <span class="new">₹147</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <span class="discount">30% OFF</span>
+                <img src="https://d1sl07a7h3d3fr.cloudfront.net/admin/product/5e6a80ec-c12a-4f5d-8834-e91af04db9c9-Country-Green-Pears.jpg" alt="">
+                <h5>Country Green Pears</h5>
+
+                <select class="qty-select">
+                    <option>500g</option>
+                    <option>1 Kg</option>
+                </select>
+
+                <p class="price">
+                    <span class="old">₹250</span>
+                    <span class="new">₹150</span>
+                </p>
+
+                <button class="add-btn">Add to Cart</button>
+            </div>  
+    </main>
+</div>
+
+<!--Contact page-->
+  <section>
+    <div class="aboutus2">
+    <div class="aboutussid2">
+        <h2 style="margin: 20px; color: rgb(245, 250, 210);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;BigBasket</h2>
+       <br>
+         <h6> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Address :- 407/7, F.C. Road, Sreenath Plaza ,<br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Chhatrpati Shivaji Nagar,
+<br> <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chengalpattu,
+   <br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Pune - 411001</h6><br>
+   &nbsp;&nbsp;&nbsp; <button type="button" class="btn2"> <a class="nav-link2" href="#">Privacy Policy </a></button>
+<button type="button" class="btn2"><a class="nav-link2" href="#">Refund Policy</a></button>
+<button type="button" class="btn2"><a class="nav-link2" href="#">Shipping Policy </a></button>
+<br><br>
+<h6>&nbsp;&nbsp;&nbsp;&nbsp;Copyright © 2025 Pothys Mart. All Right Reserved</h6>
+            
+  </div>
+  <div class="aboutussid2">
+     <br><br><br><br>
+           <h4>Need Help</h4> <br>
+           <h5>&nbsp;&nbsp;<i class="fa-solid fa-phone"></i>&nbsp;&nbsp;&nbsp;+917305393222 / +9104443666333</h5> 
+           <hr>
+           <h5>&nbsp;&nbsp;<i class="fa-solid fa-envelope"></i>&nbsp;&nbsp;&nbsp;abc54@gmail.com</h5> 
+           <hr>
+           <br><br>
+          <h1> <i class="fa-brands fa-square-instagram"><a href=""></a></i>
+          <i class="fa-brands fa-facebook"><a href=""></a></i>
+        <i class="fa-brands fa-linkedin"><a href=""></a></i>
+      <i class="fa-brands fa-youtube"><a href=""></a></i>
+    <i class="fa-brands fa-square-twitter"><a href=""></a></i></h1> 
+        </div>
+        <div class="aboutussid2">
+           <br><br><br><br>
+           <h4>Category :</h4> <br> 
+            <h6>Fruits & Vegetables |Staples |Snacks & Namkeens |<br>Beverages |Chilled & Dairy Foods |Ready To Cook |Ready To Eat |Baby Care
+               |Household Essentials |Cleaning Needs |Health Care |Personal Care |Stationaries |Skin Care
+                |Oral Care |Creams & Lotions |Crockeries.</h6><br>
+                <h5>Links</h5><br>
+                 <button type="button" class="btn2"> <a class="nav-link2" href="#">Home </a></button>
+<button type="button" class="btn2"><a class="nav-link2" href="#">Deals</a></button>
+        </div>
+  </div>
+  </section>
+</body>
+</html>
